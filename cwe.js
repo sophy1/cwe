@@ -1,8 +1,6 @@
 // This will show examples related with the Common Weakness Enumeration (CWE).
-    function CWE_476() { // NULL_POINTER
-        var obj;
-        var y = obj.x;
-        console.log(y);
+    function CWE_685_1() { 
+        return Math.atan2(a/b);
     }
 
     function CWE_476() { // NULL_POINTER
